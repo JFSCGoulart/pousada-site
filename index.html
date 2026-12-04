@@ -1,19 +1,100 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conheça a Pousada Safira, um refúgio de paz e tranquilidade. Consulte disponibilidade pelo WhatsApp.">
-  <title>Pousada Safira - Conforto e Natureza</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css">
-  <script defer src="assets/js/site.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pousada Safira: conforto, natureza e hospitalidade em Trancoso, Bahia.">
+    <title>Pousada Safira | Conforto e natureza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-<body data-page="home">
-  <div id="site-header"></div>
-  <main id="content"><noscript>Ative o JavaScript para visualizar o site.</noscript></main>
-  <div id="site-footer"></div>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a class="brand" href="index.html" aria-label="Pousada Safira, página inicial"><span class="brand-mark">P<span>S</span></span><span class="brand-name">Pousada Safira<small>TRANCOSO · BAHIA</small></span></a>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <div class="nav-links">
+                <a class="active" href="index.html">Início</a><a href="quartos.html">Quartos</a><a href="galeria.html">Galeria</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a>
+                <a class="button button-small" href="https://wa.me/5531990623186?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Safira." target="_blank" rel="noopener">Reservar <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-home">
+            <div class="hero-shade"></div>
+            <div class="hero-content container">
+                <p class="eyebrow eyebrow-light">Seu refúgio em Trancoso</p>
+                <h1>Onde o conforto<br>encontra a natureza.</h1>
+                <p class="hero-copy">Uma pausa tranquila, cercada de beleza, cuidado e hospitalidade.</p>
+                <div class="hero-actions"><a class="button" href="https://wa.me/5531990623186?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Safira." target="_blank" rel="noopener">Consultar disponibilidade <span aria-hidden="true">↗</span></a><a class="button button-outline" href="quartos.html">Conhecer os quartos</a></div>
+            </div>
+            <a class="scroll-hint" href="#refugio" aria-label="Role para conhecer a pousada"><span></span> Descubra a pousada</a>
+        </section>
+
+        <section class="section section-cream" id="refugio">
+            <div class="container split-layout">
+                <div class="copy-block reveal">
+                    <p class="eyebrow">Um lugar para desacelerar</p>
+                    <h2>Um refúgio feito para você.</h2>
+                    <p>A Pousada Safira é o destino ideal para quem busca tranquilidade e contato com a natureza. Em Trancoso, cada detalhe foi pensado para tornar sua estadia leve, acolhedora e inesquecível.</p>
+                    <p>Desfrute de quartos confortáveis, momentos de descanso e a hospitalidade baiana que faz você se sentir em casa.</p>
+                    <a class="text-link" href="sobre.html">Conheça nossa história <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="image-pair reveal">
+                    <img class="image-tall" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=85" alt="Piscina cercada por vegetação">
+                    <img class="image-offset" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=700&q=85" alt="Quarto acolhedor da pousada">
+                    <span class="image-caption">A beleza está em cada detalhe</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-white">
+            <div class="container">
+                <div class="section-heading reveal"><p class="eyebrow">Para aproveitar sem pressa</p><h2>Pequenos detalhes. Grandes momentos.</h2><p>Conforto e cuidado para você aproveitar cada instante da sua estadia.</p></div>
+                <div class="feature-grid">
+                    <article class="feature-card reveal"><span class="feature-icon">☼</span><h3>Café da manhã</h3><p>Sabores frescos e regionais para começar bem o dia.</p></article>
+                    <article class="feature-card reveal"><span class="feature-icon">⌁</span><h3>Piscina</h3><p>Um convite para relaxar e curtir o clima tropical.</p></article>
+                    <article class="feature-card reveal"><span class="feature-icon">⌁</span><h3>Wi-Fi gratuito</h3><p>Conectividade em todas as áreas da pousada.</p></article>
+                    <article class="feature-card reveal"><span class="feature-icon">♡</span><h3>Bem receber</h3><p>Uma equipe atenciosa, pronta para ajudar você.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-cream">
+            <div class="container">
+                <div class="section-heading reveal"><p class="eyebrow">Seu descanso começa aqui</p><h2>Acomodações para chamar de suas.</h2><p>Escolha o espaço ideal e aproveite uma estadia especial em Trancoso.</p></div>
+                <div class="room-grid">
+                    <article class="room-card reveal"><a class="room-photo" href="quarto.html?quarto=quarto-standard"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85" alt="Quarto Standard"><span>Até 2 pessoas</span></a><div class="room-info"><p class="eyebrow">Conforto essencial</p><h3>Quarto Standard</h3><p>Aconchegante e tranquilo, ideal para casais.</p><div class="room-bottom"><strong>R$ 250 <small>/ noite</small></strong><a class="text-link" href="quarto.html?quarto=quarto-standard">Ver quarto →</a></div></div></article>
+                    <article class="room-card reveal"><a class="room-photo" href="quarto.html?quarto=suite-luxo"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Suíte Luxo"><span>Até 2 pessoas</span></a><div class="room-info"><p class="eyebrow">Uma ocasião especial</p><h3>Suíte Luxo</h3><p>Espaçosa, com varanda privativa e banheira.</p><div class="room-bottom"><strong>R$ 450 <small>/ noite</small></strong><a class="text-link" href="quarto.html?quarto=suite-luxo">Ver quarto →</a></div></div></article>
+                    <article class="room-card reveal"><a class="room-photo" href="quarto.html?quarto=quarto-familia"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=85" alt="Quarto Família"><span>Até 4 pessoas</span></a><div class="room-info"><p class="eyebrow">Para estar junto</p><h3>Quarto Família</h3><p>Mais espaço e conforto para toda a família.</p><div class="room-bottom"><strong>R$ 380 <small>/ noite</small></strong><a class="text-link" href="quarto.html?quarto=quarto-familia">Ver quarto →</a></div></div></article>
+                </div>
+                <div class="center-action"><a class="button button-quiet" href="quartos.html">Ver todas as acomodações <span aria-hidden="true">→</span></a></div>
+            </div>
+        </section>
+
+        <section class="section section-white">
+            <div class="container">
+                <div class="section-heading reveal"><p class="eyebrow">Um pouco da Safira</p><h2>Um cenário para guardar na memória.</h2></div>
+                <div class="gallery-preview reveal">
+                    <a href="galeria.html"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=850&q=85" alt="Fachada da pousada"><span>Ver a pousada <b>↗</b></span></a>
+                    <a href="galeria.html"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=850&q=85" alt="Piscina"><span>Um lugar para relaxar <b>↗</b></span></a>
+                    <a href="galeria.html"><img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=850&q=85" alt="Café da manhã"><span>Sabores da manhã <b>↗</b></span></a>
+                </div>
+                <div class="center-action"><a class="text-link" href="galeria.html">Explore a galeria completa →</a></div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container quote-content reveal"><span class="quote-mark">“</span><p>Atendimento impecável e um lugar encantador. Cada detalhe fez nossa viagem ainda mais especial.</p><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><small>Hóspedes da Pousada Safira</small></div>
+        </section>
+
+        <section class="cta-band"><div class="container cta-content"><div><p class="eyebrow eyebrow-light">Sua próxima viagem começa agora</p><h2>Trancoso espera por você.</h2></div><a class="button button-light" href="https://wa.me/5531990623186?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20uma%20reserva%20na%20Pousada%20Safira." target="_blank" rel="noopener">Fale com a pousada <span aria-hidden="true">↗</span></a></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>S</span></span><span class="brand-name">Pousada Safira<small>TRANCOSO · BAHIA</small></span></a><p>Um refúgio de paz, natureza e hospitalidade.</p></div><div><h2>Explore</h2><a href="quartos.html">Acomodações</a><a href="galeria.html">Galeria</a><a href="sobre.html">A pousada</a><a href="contato.html">Contato</a></div><div><h2>Fale conosco</h2><a href="tel:+5531990623186">+55 (31) 99062-3186</a><a href="mailto:contato@pousadasafira.com">contato@pousadasafira.com</a><span>Trancoso, Bahia</span></div><div><h2>Vamos conversar?</h2><p>Estamos prontos para ajudar você a planejar sua estadia.</p><a class="footer-whatsapp" href="https://wa.me/5531990623186" target="_blank" rel="noopener">WhatsApp ↗</a></div></div><div class="container footer-bottom"><span>© <span data-year></span> Pousada Safira. Todos os direitos reservados.</span><span>Feito para momentos especiais.</span></div></footer>
 </body>
 </html>
